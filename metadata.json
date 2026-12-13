@@ -1,0 +1,6 @@
+{
+  "name": "Kidults & Co.",
+  "description": "Fun, creative, and innovative toys, collectibles, games, tech accessories, quirky gadgets, and lifestyle essentials for kids and adults in Market Yard, Pune.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
